@@ -1,5 +1,4 @@
-In simple terms DASM allows you to apply a defined set of changes to a method (or class), optionally you can choose to create a new
-method (or class) instead of overwriting the existing one.
+At its core DASM is a java templating library that uses code *not written* as a template _**as a template**_.
 
 There are two key DASM concepts, the **Redirect** and the **Transform**:
 
