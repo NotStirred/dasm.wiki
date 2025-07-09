@@ -70,4 +70,4 @@ public class Bar {
 ```
 [1] Vector2's `Vector2 add(Vector2)` and Vec2d's `Vec2d add(Vec2d)` match after the type redirect, so no method redirect was required
 
-[[Back to the homepage|https://github.com/NotStirred/dasm/wiki]]
+[[Back to the homepage|https://github.com/NotStirred/dasm/wiki#full-docs]]
