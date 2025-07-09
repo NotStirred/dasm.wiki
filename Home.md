@@ -16,12 +16,12 @@ There are two key DASM concepts, the **Redirect** and the **Transform**:
 
 ---
 
-### Intro
+## Intro
 First see [[this Quick Example|A-Quick-Example]]
 
-### Full Docs
+## Full Docs
 
-#### Redirects
+### Redirects
 - [[Redirect Sets|Redirect-Sets]]
 - [[Containers|Containers]]
 - [[Type Redirects|Type-Redirects]]
@@ -30,6 +30,6 @@ First see [[this Quick Example|A-Quick-Example]]
 - [[Field To Method Redirects|Field-To-Method-Redirects]]
 - [[Constructor To Factory Redirects|Constructor-To-Factory-Redirects]]
 
-#### Transforms
+### Transforms
 - [[Method Transforms|Method-Transforms]]
 - [[Class Transforms|Class-Transforms]]
