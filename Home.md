@@ -9,7 +9,7 @@ There are two key DASM concepts, the **Redirect** and the **Transform**:
 > DASM acts on **bytecode**, in which methods/fields are referenced not just by name but by their exact parameters/type.
 >
 > As a result if you have a field `private Foo foo;` and want to redirect it to `private Bar bar;` both a 
-> [field redirect](#field-redirects) from `foo` -> `bar` **and** a [type redirect](#type-redirects) from `Foo` -> `Bar`
+> [[field redirect|Field-Redirects]] from `foo` -> `bar` **and** a [[type redirect|Type-Redirects]] from `Foo` -> `Bar`
 > are required. The same applies to method names and method parameters etc.
 >
 > Otherwise the bytecode will reference `bar` as if it had type `Foo` which makes no sense
