@@ -3,7 +3,7 @@ At its core DASM is a java templating library that uses code *not written* as a 
 There are two key DASM concepts, the **Redirect** and the **Transform**:
 
 - A **Redirect** allows you to specify a how a method should be changed
-- A **Transform** tells DASM to apply a set of redirects to a target method (or duplicate it)
+- A **Transform** tells DASM to apply a set of redirects to a target
 
 > [!IMPORTANT]
 > DASM acts on **bytecode**, in which methods and fields are referenced not just by name but by their exact parameters/type.
@@ -14,3 +14,22 @@ There are two key DASM concepts, the **Redirect** and the **Transform**:
 >
 > Otherwise the bytecode will reference `bar` as if it had type `Foo` which makes no sense
 
+---
+
+### Intro
+First see [[this Quick Example|A-Quick-Example]]
+
+### Full Docs
+
+#### Redirects
+- [[Redirect Sets|Redirect-Sets]]
+- [[Containers|Containers]]
+- [[Type Redirects|Type-Redirects]]
+- [[Method Redirects|Method-Redirects]]
+- [[Field Redirects|Field-Redirects]]
+- [[Field To Method Redirects|Field-To-Method-Redirects]]
+- [[Constructor To Factory Redirects|Constructor-To-Factory-Redirects]]
+
+#### Transforms
+- [[Method Transforms|Method-Transforms]]
+- [[Class Transforms|Class-Transforms]]
