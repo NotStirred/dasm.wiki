@@ -19,7 +19,7 @@ public class Foo {
 }
 ```
 
-### Our redirect set
+### The redirect set
 
 Tells DASM to replace:
 
