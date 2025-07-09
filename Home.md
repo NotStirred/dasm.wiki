@@ -12,5 +12,5 @@ There are two key DASM concepts, the **Redirect** and the **Transform**:
 > [field redirect](#field-redirects) from `foo` -> `bar` **and** a [type redirect](#type-redirects) from `Foo` -> `Bar`
 > are required. The same applies to method names and method parameters etc.
 >
-> Otherwise the bytecode will reference `bar` as if it had type `Foo` which makes no sense,
+> Otherwise the bytecode will reference `bar` as if it had type `Foo` which makes no sense
 
