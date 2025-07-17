@@ -24,8 +24,8 @@ public class Foo {
 Tells DASM to replace:
 
 - `Vector2` with `Vec2d`
-- `addInplace(Vector2)` with `add(Vec2)`
-- `subInplace(Vector2)` with `sub(Vec2)`
+- `void addInplace(Vector2)` with `void add(Vec2)`
+- `void subInplace(Vector2)` with `void sub(Vec2)`
 - `new Vector2(double, double)` with `of(double, double)`
 
 ```java
