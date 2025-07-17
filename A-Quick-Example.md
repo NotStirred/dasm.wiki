@@ -26,7 +26,7 @@ Tells DASM to replace:
 - `Vector2` with `Vec2d`
 - `void addInplace(Vector2)` with `void add(Vec2)`
 - `void subInplace(Vector2)` with `void sub(Vec2)`
-- `new Vector2(double, double)` with `of(double, double)`
+- `new Vector2(double, double)` with `Vec2 of(double, double)`
 
 ```java
 @RedirectSet
