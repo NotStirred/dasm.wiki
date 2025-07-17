@@ -5,7 +5,7 @@ Much of the rest of the Wiki is very focused on exactly what each annotation doe
 ## The Setup
 
 In this example there is a single method (`doSomeVector2Maths`) which uses the class `Vector2` to do some _highly complex
-and brittle_ maths which I would rather not manually duplicate for `Vec2`.
+and brittle_ maths which I would rather not manually duplicate for `Vec2d`.
 
 ### The source class:
 
@@ -24,9 +24,9 @@ public class Foo {
 Tells DASM to replace:
 
 - `Vector2` with `Vec2d`
-- `void addInplace(Vector2)` with `void add(Vec2)`
-- `void subInplace(Vector2)` with `void sub(Vec2)`
-- `new Vector2(double, double)` with `Vec2 of(double, double)`
+- `void addInplace(Vector2)` with `void add(Vec2d)`
+- `void subInplace(Vector2)` with `void sub(Vec2d)`
+- `new Vector2(double, double)` with `Vec2d of(double, double)`
 
 ```java
 @RedirectSet
