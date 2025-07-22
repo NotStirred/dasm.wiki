@@ -1,3 +1,5 @@
+Developers may find the Intellij plugin useful: [DASM Development](https://plugins.jetbrains.com/plugin/27845-dasm-development/), it comes with auto-complete and useful errors/warnings about improper DASM usage.
+
 At its core DASM is a java templating library that uses code *not written* as a template _**as a template**_.
 
 There are two key DASM concepts, the **Redirect** and the **Transform**:
